@@ -1,11 +1,43 @@
 {
-  "updated": "2026-11-28T15:01:01.419Z",
+  "updated": "2026-11-29T15:01:49.334Z",
   "items": [
+    {
+      "id": 40999,
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
+      "source": "NASA",
+      "published_at": "2026-11-29"
+    },
+    {
+      "id": 40998,
+      "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+      "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
+      "source": "NASASpaceflight",
+      "published_at": "2026-11-28"
+    },
+    {
+      "id": 40996,
+      "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127_Cygnus_NG-25.jpeg",
+      "source": "Spaceflight Now",
+      "published_at": "2026-11-28"
+    },
     {
       "id": 40995,
       "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
       "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
       "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/04/20260414-Falcon-9-File.jpg",
+      "source": "Spaceflight Now",
+      "published_at": "2026-11-28"
+    },
+    {
+      "id": 40997,
+      "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+      "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg",
       "source": "Spaceflight Now",
       "published_at": "2026-11-28"
     },
@@ -31,38 +63,6 @@
       "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
       "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/novaspace-square.png?fit=1021%2C1024&ssl=1",
       "source": "SpaceNews",
-      "published_at": "2026-11-27"
-    },
-    {
-      "id": 40991,
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
-      "source": "NASA",
-      "published_at": "2026-11-27"
-    },
-    {
-      "id": 40990,
-      "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-      "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/23529451-6CE1-4D52-97E8-7B3632FF058C.jpeg",
-      "source": "NASASpaceflight",
-      "published_at": "2026-11-27"
-    },
-    {
-      "id": 40989,
-      "title": "Hundreds of ArianeGroup Workers Strike in Bremen",
-      "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
-      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Hundreds-of-ArianeGroup-Workers-Strike-in-Bremen.webp",
-      "source": "European Spaceflight",
-      "published_at": "2026-11-27"
-    },
-    {
-      "id": 40988,
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-      "image_url": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg",
-      "source": "NASA",
       "published_at": "2026-11-27"
     }
   ]
