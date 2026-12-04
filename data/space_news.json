@@ -1,69 +1,69 @@
 {
-  "updated": "2026-12-03T06:12:35.030Z",
+  "updated": "2026-12-04T14:19:00.261Z",
   "items": [
     {
-      "id": 41034,
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg",
+      "id": 41049,
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": 41050,
+      "title": "Major Storm Soaks Southern California",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": 41048,
+      "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+      "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-04"
+    },
+    {
+      "id": 41047,
+      "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
+      "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/",
+      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2024/10/lori-Glaze-217x300.webp",
+      "source": "SpacePolicyOnline.com",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": 41046,
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
       "source": "NASA",
       "published_at": "2026-12-03"
     },
     {
-      "id": 41035,
-      "title": "America’s First Homestead Claim",
-      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005.jpg",
+      "id": 41045,
+      "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+      "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326.jpeg",
+      "source": "NASASpaceflight",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": 41044,
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg",
       "source": "NASA",
       "published_at": "2026-12-03"
     },
     {
-      "id": 41033,
-      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-      "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
-      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square1.png?fit=1024%2C1024&ssl=1",
+      "id": 41043,
+      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1",
       "source": "SpaceNews",
       "published_at": "2026-12-03"
-    },
-    {
-      "id": 41032,
-      "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-      "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55682528119_fa1e7a85a0_o-scaled.jpg",
-      "source": "NASASpaceflight",
-      "published_at": "2026-12-02"
-    },
-    {
-      "id": 41031,
-      "title": "Latitude advances Zephyr second stage from factory to test stand",
-      "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369.jpg",
-      "source": "NASASpaceflight",
-      "published_at": "2026-12-02"
-    },
-    {
-      "id": 41029,
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "url": "https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-02"
-    },
-    {
-      "id": 41030,
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-02"
-    },
-    {
-      "id": 41028,
-      "title": "Approach Above Africa",
-      "url": "https://www.nasa.gov/image-article/approach-above-africa/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-02"
     }
   ]
 }
