@@ -1,69 +1,69 @@
 {
-  "updated": "2026-12-04T14:19:00.261Z",
+  "updated": "2026-12-05T15:12:21.943Z",
   "items": [
     {
-      "id": 41049,
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-04"
+      "id": 41061,
+      "title": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
+      "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redirect-260M-Euros-From-Existing-Programmes-to-Fund-New-Exploration-Projects.webp",
+      "source": "European Spaceflight",
+      "published_at": "2026-12-05"
     },
     {
-      "id": 41050,
-      "title": "Major Storm Soaks Southern California",
-      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg",
+      "id": 41060,
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg",
       "source": "NASA",
-      "published_at": "2026-12-04"
+      "published_at": "2026-12-05"
     },
     {
-      "id": 41048,
-      "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-      "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
+      "id": 41059,
+      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+      "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175.jpg",
+      "source": "NASASpaceflight",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": 41058,
+      "title": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
+      "url": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/",
+      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/12/goddard-rpt-slide-300x151.jpg",
+      "source": "SpacePolicyOnline.com",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": 41057,
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-05"
+    },
+    {
+      "id": 41056,
+      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+      "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
       "source": "Spaceflight Now",
       "published_at": "2026-12-04"
     },
     {
-      "id": 41047,
-      "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
-      "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/",
-      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2024/10/lori-Glaze-217x300.webp",
-      "source": "SpacePolicyOnline.com",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": 41046,
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
-      "source": "NASA",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": 41045,
-      "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-      "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326.jpeg",
+      "id": 41055,
+      "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+      "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
       "source": "NASASpaceflight",
-      "published_at": "2026-12-03"
+      "published_at": "2026-12-04"
     },
     {
-      "id": 41044,
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america%E2%80%99s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg",
+      "id": 41054,
+      "title": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
       "source": "NASA",
-      "published_at": "2026-12-03"
-    },
-    {
-      "id": 41043,
-      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1",
-      "source": "SpaceNews",
-      "published_at": "2026-12-03"
+      "published_at": "2026-12-04"
     }
   ]
 }
