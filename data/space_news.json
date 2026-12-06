@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-05T15:12:21.943Z",
+  "updated": "2026-12-06T15:13:56.605Z",
   "items": [
+    {
+      "id": 41064,
+      "title": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
+      "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp",
+      "source": "European Spaceflight",
+      "published_at": "2026-12-06"
+    },
+    {
+      "id": 41063,
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "image_url": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+      "source": "NASA",
+      "published_at": "2026-12-06"
+    },
+    {
+      "id": 41062,
+      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-05"
+    },
     {
       "id": 41061,
       "title": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
@@ -40,30 +64,6 @@
       "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg",
       "source": "NASA",
       "published_at": "2026-12-05"
-    },
-    {
-      "id": 41056,
-      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-      "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
-      "source": "Spaceflight Now",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": 41055,
-      "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-      "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
-      "source": "NASASpaceflight",
-      "published_at": "2026-12-04"
-    },
-    {
-      "id": 41054,
-      "title": "Artemis III Crew Inspects Orion",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-04"
     }
   ]
 }
