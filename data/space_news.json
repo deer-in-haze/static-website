@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-07T18:26:26.456Z",
+  "updated": "2026-12-08T17:39:09.983Z",
   "items": [
     {
-      "id": 41073,
-      "title": "Satellites in the Thermosphere",
-      "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-      "image_url": "https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
+      "id": 41091,
+      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
       "source": "NASA",
-      "published_at": "2026-12-07"
+      "published_at": "2026-12-08"
     },
     {
-      "id": 41074,
-      "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
-      "url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
-      "image_url": "https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-07"
+      "id": 41090,
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/White-CPL-Logo-2000-x-2000-px.png?fit=1024%2C1024&ssl=1",
+      "source": "SpaceNews",
+      "published_at": "2026-12-08"
     },
     {
-      "id": 41071,
-      "title": "NASA Heliophysics Prize",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
-      "image_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001435/GSFC_20171208_Archive_e001435~large.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-07"
-    },
-    {
-      "id": 41070,
-      "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-      "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261207_OneWeb-21.jpeg",
-      "source": "Spaceflight Now",
-      "published_at": "2026-12-07"
-    },
-    {
-      "id": 41069,
-      "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
-      "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
-      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Astronaut-Sophie-Adenot-Awarded-French-Gold-Medal-for-National-Defence.webp",
+      "id": 41088,
+      "title": "ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation",
+      "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Meets-With-French-Lawmaker-Pushing-for-its-Nationalisation.webp",
       "source": "European Spaceflight",
-      "published_at": "2026-12-07"
+      "published_at": "2026-12-08"
     },
     {
-      "id": 41068,
-      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space.jpg",
-      "source": "Arstechnica",
-      "published_at": "2026-12-07"
-    },
-    {
-      "id": 41067,
-      "title": "APOD: 2026 December 7 – Deep Andromeda",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg",
+      "id": 41087,
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg",
       "source": "NASA",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": 41089,
+      "title": "Flooding Along the Saint Johns River",
+      "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": 41086,
+      "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+      "url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/romanfirstimages.jpg",
+      "source": "NASASpaceflight",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": 41085,
+      "title": "NASA Rejoices in First Images from Roman Space Telescope",
+      "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/",
+      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/12/Roman-collage-300x169.webp",
+      "source": "SpacePolicyOnline.com",
       "published_at": "2026-12-07"
     },
     {
-      "id": 41066,
-      "title": "A Greener Anatahan",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg",
+      "id": 41084,
+      "title": "NASA’s Roman Space Telescope First Images Revealed",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
       "source": "NASA",
       "published_at": "2026-12-07"
     }
