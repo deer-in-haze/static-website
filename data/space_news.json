@@ -1,69 +1,69 @@
 {
-  "updated": "2026-12-09T19:56:53.422Z",
+  "updated": "2026-12-10T21:56:47.831Z",
   "items": [
     {
-      "id": 41128,
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg",
+      "id": 41159,
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
       "source": "NASA",
-      "published_at": "2026-12-09"
+      "published_at": "2026-12-10"
     },
     {
-      "id": 41126,
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg",
+      "id": 41158,
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
       "source": "NASA",
-      "published_at": "2026-12-09"
+      "published_at": "2026-12-10"
     },
     {
-      "id": 41127,
-      "title": "Senate Releases CR, NDAA, as Deadline Looms",
-      "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
-      "image_url": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
-      "source": "SpacePolicyOnline.com",
-      "published_at": "2026-12-09"
-    },
-    {
-      "id": 41125,
-      "title": "A Colorful View from the International Space Station",
-      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-09"
-    },
-    {
-      "id": 41123,
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-09"
-    },
-    {
-      "id": 41122,
-      "title": "Finding the gaps in space situational awareness",
-      "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
-      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-friedling-scaled.jpg?fit=1024%2C768&ssl=1",
+      "id": 41142,
+      "title": "Space Force targets budget and procurement rules in next phase of reforms",
+      "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/261208-F-AT849-5349-scaled.jpg?fit=1024%2C681&ssl=1",
       "source": "SpaceNews",
-      "published_at": "2026-12-09"
+      "published_at": "2026-12-10"
     },
     {
-      "id": 41118,
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-09"
+      "id": 41141,
+      "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
+      "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Awards-MaiaSpace-Launcher-Challenge-Contract-Months-After-Others.webp",
+      "source": "European Spaceflight",
+      "published_at": "2026-12-10"
     },
     {
-      "id": 41119,
-      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-      "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png",
+      "id": 41140,
+      "title": "A new test for Space Force acquisition",
+      "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-hernandez-baquero-scaled.jpg?fit=1024%2C768&ssl=1",
+      "source": "SpaceNews",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": 41139,
+      "title": "Two years after a near-death experience, Relativity Space is roaring back to life",
+      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LB_-S1-Stage-Mate_00.png",
+      "source": "Arstechnica",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": 41138,
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg",
       "source": "NASA",
-      "published_at": "2026-12-09"
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": 41143,
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "image_url": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp",
+      "source": "ESA",
+      "published_at": "2026-12-10"
     }
   ]
 }
