@@ -1,69 +1,69 @@
 {
-  "updated": "2026-12-10T21:56:47.831Z",
+  "updated": "2026-12-11T22:51:38.308Z",
   "items": [
     {
-      "id": 41159,
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
+      "id": 41414,
+      "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
+      "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/",
+      "image_url": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
       "source": "NASA",
-      "published_at": "2026-12-10"
+      "published_at": "2026-12-11"
     },
     {
-      "id": 41158,
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": 41142,
-      "title": "Space Force targets budget and procurement rules in next phase of reforms",
-      "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/261208-F-AT849-5349-scaled.jpg?fit=1024%2C681&ssl=1",
-      "source": "SpaceNews",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": 41141,
-      "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
-      "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
-      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Awards-MaiaSpace-Launcher-Challenge-Contract-Months-After-Others.webp",
-      "source": "European Spaceflight",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": 41140,
-      "title": "A new test for Space Force acquisition",
-      "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-hernandez-baquero-scaled.jpg?fit=1024%2C768&ssl=1",
-      "source": "SpaceNews",
-      "published_at": "2026-12-10"
-    },
-    {
-      "id": 41139,
-      "title": "Two years after a near-death experience, Relativity Space is roaring back to life",
-      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LB_-S1-Stage-Mate_00.png",
+      "id": 41413,
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069.jpg",
       "source": "Arstechnica",
-      "published_at": "2026-12-10"
+      "published_at": "2026-12-11"
     },
     {
-      "id": 41138,
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg",
+      "id": 41412,
+      "title": "Historical Wind Tunnel Gallery",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg",
       "source": "NASA",
-      "published_at": "2026-12-10"
+      "published_at": "2026-12-11"
     },
     {
-      "id": 41143,
-      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-      "image_url": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp",
-      "source": "ESA",
-      "published_at": "2026-12-10"
+      "id": 41402,
+      "title": "Basic Object Motion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-11"
+    },
+    {
+      "id": 41403,
+      "title": "Motion of Free Falling Object",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-11"
+    },
+    {
+      "id": 41404,
+      "title": "Free Fall without Air Resistance",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-11"
+    },
+    {
+      "id": 41405,
+      "title": "Falling Object with Air Resistance",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-11"
+    },
+    {
+      "id": 41406,
+      "title": "Aircraft Motion – Newton’s first law",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-11"
     }
   ]
 }
