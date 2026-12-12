@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-11T22:51:38.308Z",
+  "updated": "2026-12-12T21:32:20.676Z",
   "items": [
+    {
+      "id": 41418,
+      "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
+      "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp",
+      "source": "European Spaceflight",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": 41417,
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": 41416,
+      "title": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
+      "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/",
+      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
+      "source": "SpacePolicyOnline.com",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": 41415,
+      "title": "What comes next for the Space Development Agency",
+      "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&ssl=1",
+      "source": "SpaceNews",
+      "published_at": "2026-12-12"
+    },
     {
       "id": 41414,
       "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
@@ -30,38 +62,6 @@
       "title": "Basic Object Motion",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
       "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-11"
-    },
-    {
-      "id": 41403,
-      "title": "Motion of Free Falling Object",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-11"
-    },
-    {
-      "id": 41404,
-      "title": "Free Fall without Air Resistance",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-11"
-    },
-    {
-      "id": 41405,
-      "title": "Falling Object with Air Resistance",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-11"
-    },
-    {
-      "id": 41406,
-      "title": "Aircraft Motion – Newton’s first law",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
       "source": "NASA",
       "published_at": "2026-12-11"
     }
