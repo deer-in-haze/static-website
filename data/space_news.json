@@ -1,69 +1,69 @@
 {
-  "updated": "2026-12-17T12:21:32.565Z",
+  "updated": "2026-12-18T11:58:10.494Z",
   "items": [
     {
-      "id": 41469,
-      "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
-      "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
-      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Billion-Euros-Avio-Takeover-Bid.webp",
+      "id": 41486,
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-18"
+    },
+    {
+      "id": 41485,
+      "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
+      "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Role-for-Another.webp",
       "source": "European Spaceflight",
-      "published_at": "2026-12-17"
+      "published_at": "2026-12-18"
     },
     {
-      "id": 41467,
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+      "id": 41484,
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-18"
+    },
+    {
+      "id": 41483,
+      "title": "A Gold View of the Blue Planet",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-18"
+    },
+    {
+      "id": 41482,
+      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-18"
+    },
+    {
+      "id": 41481,
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg",
       "source": "NASA",
       "published_at": "2026-12-17"
     },
     {
-      "id": 41468,
-      "title": "Terra’s Parting Shot",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20000224.jpg",
-      "source": "NASA",
+      "id": 41480,
+      "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+      "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+      "source": "Spaceflight Now",
       "published_at": "2026-12-17"
     },
     {
-      "id": 41465,
-      "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-      "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_station_2_3.png",
+      "id": 41478,
+      "title": "Ariane 6 to launch MetOp-SGB1 weather satellite",
+      "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
       "source": "NASASpaceflight",
-      "published_at": "2026-12-16"
-    },
-    {
-      "id": 41464,
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-16"
-    },
-    {
-      "id": 41463,
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png",
-      "source": "NASA",
-      "published_at": "2026-12-16"
-    },
-    {
-      "id": 41461,
-      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-      "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-      "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1",
-      "source": "SpaceNews",
-      "published_at": "2026-12-16"
-    },
-    {
-      "id": 41462,
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-16"
+      "published_at": "2026-12-17"
     }
   ]
 }
