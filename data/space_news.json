@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-19T11:28:59.379Z",
+  "updated": "2026-12-20T11:37:46.076Z",
   "items": [
+    {
+      "id": 41515,
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-20"
+    },
+    {
+      "id": 41514,
+      "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+      "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-20-04-02-35-118.jpg",
+      "source": "NASASpaceflight",
+      "published_at": "2026-12-20"
+    },
     {
       "id": 41513,
       "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
@@ -46,22 +62,6 @@
       "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
       "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
       "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-18"
-    },
-    {
-      "id": 41507,
-      "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
-      "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg",
-      "source": "Spaceflight Now",
-      "published_at": "2026-12-18"
-    },
-    {
-      "id": 41506,
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
       "source": "NASA",
       "published_at": "2026-12-18"
     }
