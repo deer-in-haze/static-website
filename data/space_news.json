@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-20T11:37:46.076Z",
+  "updated": "2026-12-21T14:13:13.815Z",
   "items": [
+    {
+      "id": 41520,
+      "title": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+      "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp",
+      "source": "European Spaceflight",
+      "published_at": "2026-12-21"
+    },
+    {
+      "id": 41519,
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-21"
+    },
+    {
+      "id": 41518,
+      "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-20"
+    },
+    {
+      "id": 41517,
+      "title": "What’s Happening in Space Policy December 20-31, 2026",
+      "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/",
+      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2019/12/happy-holidays-penguin-300x234.png",
+      "source": "SpacePolicyOnline.com",
+      "published_at": "2026-12-20"
+    },
+    {
+      "id": 41516,
+      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-20"
+    },
     {
       "id": 41515,
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
@@ -24,46 +64,6 @@
       "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead.jpg",
       "source": "NASASpaceflight",
       "published_at": "2026-12-19"
-    },
-    {
-      "id": 41512,
-      "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
-      "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
-      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Governments-Ownership-Stake-in-SaxaVord-Revealed-to-Be-Around-35-Percent.webp",
-      "source": "European Spaceflight",
-      "published_at": "2026-12-19"
-    },
-    {
-      "id": 41511,
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-19"
-    },
-    {
-      "id": 41510,
-      "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
-      "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/",
-      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg",
-      "source": "SpacePolicyOnline.com",
-      "published_at": "2026-12-19"
-    },
-    {
-      "id": 41509,
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-19"
-    },
-    {
-      "id": 41508,
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-18"
     }
   ]
 }
