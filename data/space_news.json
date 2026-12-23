@@ -1,69 +1,69 @@
 {
-  "updated": "2026-12-22T13:28:45.123Z",
+  "updated": "2026-12-23T13:05:15.749Z",
   "items": [
     {
-      "id": 41534,
-      "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
-      "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
-      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Confirms-It-Has-No-Plans-to-Join-EUs-IRIS2-Programme.webp",
+      "id": 41549,
+      "title": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
+      "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/PLD-Space-Completes-Key-MIURA-5-Engine-and-Integrated-Stage-Tests.webp",
       "source": "European Spaceflight",
+      "published_at": "2026-12-23"
+    },
+    {
+      "id": 41548,
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
+      "source": "NASA",
+      "published_at": "2026-12-23"
+    },
+    {
+      "id": 41547,
+      "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+      "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
+      "source": "Spaceflight Now",
       "published_at": "2026-12-22"
     },
     {
-      "id": 41532,
-      "title": "International Space Station down to one coolant loop after failure",
-      "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
-      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k.jpg",
+      "id": 41546,
+      "title": "Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week",
+      "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/",
+      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ISS-thermal-control-system-233x300.jpg",
+      "source": "SpacePolicyOnline.com",
+      "published_at": "2026-12-22"
+    },
+    {
+      "id": 41545,
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447.jpg",
+      "source": "Arstechnica",
+      "published_at": "2026-12-22"
+    },
+    {
+      "id": 41544,
+      "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2025/08/Gy7aFPMXMAAkg8X.jpeg",
       "source": "NASASpaceflight",
       "published_at": "2026-12-22"
     },
     {
-      "id": 41533,
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "image_url": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
+      "id": 41543,
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "image_url": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
       "source": "NASA",
       "published_at": "2026-12-22"
     },
     {
-      "id": 41531,
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG",
+      "id": 41542,
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "image_url": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg",
       "source": "NASA",
-      "published_at": "2026-12-21"
-    },
-    {
-      "id": 41530,
-      "title": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
-      "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
-      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2025/08/Starship-with-dimensions-IFT10-276x300.png",
-      "source": "SpacePolicyOnline.com",
-      "published_at": "2026-12-21"
-    },
-    {
-      "id": 41529,
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-21"
-    },
-    {
-      "id": 41528,
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg",
-      "source": "NASA",
-      "published_at": "2026-12-21"
-    },
-    {
-      "id": 41527,
-      "title": "NASA Looks Ahead to Moon Base Mission Control",
-      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-21"
+      "published_at": "2026-12-22"
     }
   ]
 }
