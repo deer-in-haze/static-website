@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-25T13:02:21.712Z",
+  "updated": "2026-12-26T12:25:11.540Z",
   "items": [
+    {
+      "id": 41565,
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-26"
+    },
     {
       "id": 41564,
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -56,14 +64,6 @@
       "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
       "source": "Spaceflight Now",
       "published_at": "2026-12-24"
-    },
-    {
-      "id": 41557,
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG",
-      "source": "NASA",
-      "published_at": "2026-12-23"
     }
   ]
 }
