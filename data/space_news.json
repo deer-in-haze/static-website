@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-26T12:25:11.540Z",
+  "updated": "2026-12-27T12:39:45.032Z",
   "items": [
+    {
+      "id": 41567,
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-27"
+    },
+    {
+      "id": 41566,
+      "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+      "source": "Spaceflight Now",
+      "published_at": "2026-12-26"
+    },
     {
       "id": 41565,
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
@@ -47,22 +63,6 @@
       "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
       "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/French-Space-Minister-Surprised-by-Abrupt-Removal-of-MaiaSpace-CEO.webp",
       "source": "European Spaceflight",
-      "published_at": "2026-12-24"
-    },
-    {
-      "id": 41559,
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-24"
-    },
-    {
-      "id": 41558,
-      "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
-      "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
-      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
-      "source": "Spaceflight Now",
       "published_at": "2026-12-24"
     }
   ]
