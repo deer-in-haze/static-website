@@ -1,69 +1,69 @@
 {
-  "updated": "2026-12-27T12:39:45.032Z",
+  "updated": "2026-12-28T15:33:54.106Z",
   "items": [
     {
-      "id": 41567,
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+      "id": 41577,
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
       "source": "NASA",
+      "published_at": "2026-12-28"
+    },
+    {
+      "id": 41576,
+      "title": "Avio Completes Third and Final Vega C Mission of 2026",
+      "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Avio-Completes-Third-and-Final-Vega-C-Mission-of-2026.webp",
+      "source": "European Spaceflight",
+      "published_at": "2026-12-28"
+    },
+    {
+      "id": 41575,
+      "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
+      "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Q-and-A-The-Man-Behind-Spains-Proposed-220-Million-Euro-Alcaraz-Space-Lab.webp",
+      "source": "European Spaceflight",
+      "published_at": "2026-12-28"
+    },
+    {
+      "id": 41574,
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-28"
+    },
+    {
+      "id": 41573,
+      "title": "Counting Down to 2027: Four",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg",
+      "source": "NASA",
+      "published_at": "2026-12-28"
+    },
+    {
+      "id": 41572,
+      "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+      "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-04-42-45-753.jpg",
+      "source": "NASASpaceflight",
+      "published_at": "2026-12-28"
+    },
+    {
+      "id": 41570,
+      "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+      "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/Menon-Arm.jpg",
+      "source": "Spaceflight Now",
       "published_at": "2026-12-27"
     },
     {
-      "id": 41566,
-      "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
-      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
-      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+      "id": 41571,
+      "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+      "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/Kutryk-SAFER.jpg",
       "source": "Spaceflight Now",
-      "published_at": "2026-12-26"
-    },
-    {
-      "id": 41565,
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-26"
-    },
-    {
-      "id": 41564,
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-25"
-    },
-    {
-      "id": 41563,
-      "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-      "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/072A8A90-8A98-4A41-BF80-EA93C8FFB30C.jpeg",
-      "source": "NASASpaceflight",
-      "published_at": "2026-12-24"
-    },
-    {
-      "id": 41562,
-      "title": "Emergency spacewalk begins to replace failed space station coolant pump",
-      "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
-      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg",
-      "source": "Spaceflight Now",
-      "published_at": "2026-12-24"
-    },
-    {
-      "id": 41561,
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-24"
-    },
-    {
-      "id": 41560,
-      "title": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
-      "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
-      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/French-Space-Minister-Surprised-by-Abrupt-Removal-of-MaiaSpace-CEO.webp",
-      "source": "European Spaceflight",
-      "published_at": "2026-12-24"
+      "published_at": "2026-12-27"
     }
   ]
 }
