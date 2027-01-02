@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T14:29:27.257Z",
+  "updated": "2027-01-02T12:59:49.538Z",
   "items": [
+    {
+      "id": 41644,
+      "title": "SpaceForest Proposes Funding the Construction of a Polish Suborbital Launch Facility",
+      "url": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/SpaceForest-Proposes-Funding-the-Construction-of-a-Polish-Suborbital-Launch-Facility.webp",
+      "source": "European Spaceflight",
+      "published_at": "2027-01-02"
+    },
+    {
+      "id": 41643,
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg",
+      "source": "NASA",
+      "published_at": "2027-01-02"
+    },
     {
       "id": 41642,
       "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
@@ -47,22 +63,6 @@
       "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/",
       "image_url": "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
       "source": "SpacePolicyOnline.com",
-      "published_at": "2026-12-31"
-    },
-    {
-      "id": 41636,
-      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg",
-      "source": "NASA",
-      "published_at": "2026-12-31"
-    },
-    {
-      "id": 41635,
-      "title": "Artemis III SLS Short Stack Rolls Out",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
-      "source": "NASA",
       "published_at": "2026-12-31"
     }
   ]
